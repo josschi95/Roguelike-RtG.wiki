@@ -76,11 +76,11 @@ Need list of random events which can be generated and their Effects
 
 Historical Figure Types
 * Leader (of City/Town/Village/Hamlet)
-        Generated randomly for each Settlement. Successors become Historical Figures
+*        Generated randomly for each Settlement. Successors become Historical Figures
 * Hero/Paragon/Champion (Can be evil or good)
-        Generated randomly by chance from each Settlement
+*        Generated randomly by chance from each Settlement
 * Legendary and Mythic Monsters
-        Generated randomly and placed in desired biomes. Claims territory like Settlements
+*        Generated randomly and placed in desired biomes. Claims territory like Settlements
 
 Events relating to settlement
 * Attack on Settlement (Siege/Raid)
@@ -182,3 +182,112 @@ Each Tarot card will have a list of possible events which can occur based on the
 A Minor Arcana card can then be dealt which will further determine the severity of the event
 
 For example, the Joker card can be dealt up or down, and accompanied by a Wand, Cup, Sword, or Pentacle. The suit of the Minor Arcana will determine which of the possible events from the available list is selected, and the number of the Minor Arcana will determine the severity.
+
+# Procedural Quests
+
+Procedural quests should be locked down as an implemented feature before procedural campaigns becomes a thing
+
+When a quest is generated, it is not “activated” until the player learns of it, whether through rumors or directly. In this way, timed quests aren’t discarded unnecessarily, but once the player learns of a quest, it has a timer that can run out and select an auto-resolution option. 
+
+Notes on Quest Design
+* The biggest issue with procedural quests is they're implemented to be introduced and completed with no influence from or impact on the rest of the story or game. It doesn't matter how many twists there are (surprise location, bonus enemies, etc.), a quest to save a nameless NPC from a nameless villian in a nameless cave, and which results in all previous instances disappearing afterwards, is not engaging.
+
+Essential Elements of Quest Design
+* Source: Where is the quest coming from?
+An official quest given by an NPC
+An unofficial quest to find place/thing mentioned in a tome/statue/engraving
+* Reason for quest existing
+* Goal: What must the player do to complete the quest?
+Fetch/Delivery Quest (Obtain an item and/or take said item to a person/place)
+Protect Quest (Escort person, defend person/location/thing from enemies)
+Destroy Quest (Kill person/monster, destroy item/artifact, destroy town defenses/raze village)
+Discovery Quest (Solve a mystery/crime, Scout out passage/encampment/region, research source of curse/ailment)
+Negotiation Quest (Diplomacy, Intrigue, and Trade. Broker a peace treaty, alliance, or trade deal between two parties)
+These each can be broken down further into more exact requirements, and combined into a multi-phase quest
+* Subject: What is the central object of the quest?
+A person/place/thing or possibly knowledge
+* Location: Where does the quest primarily take place?
+The quest may start, develop, and end in a single room, or may start and end on opposite ends of the world
+Most quests should be limited to the same region
+* Opposition: who/what is the primary antagonist for this quest and how do they tie in?
+* (Time) Restrictions
+Does the quest require action to be taken at or before a specific time?
+Time limits should be reasonably set so that the player always has enough time  to reach the destination on foot
+* Cause: What is the reason for this quest being created?
+Why must the item be obtained/delivered/destroyed?
+Why does the person need an escort/protection/need to be killed?
+Why does the location need to be discovered/protected/destroyed/scouted?
+* Journey: What happens on the way to/from the quest destination?
+* Outcome !!! : What happens when the player succeeds/fails?
+Both of these are equally important
+What material worth does the player lose or gain?
+What knowledge does the player gain? About the world, about the parties involved
+What social connections are made/lost/improved/worsened?
+Victory doesn't always result in a positive, and Defeat doesn't always result in a negative
+
+!!! In reference to all of the notes below, I think the best approach may be a combination of what's listed below
+* Use multiple methods to generate quests, a Needs/Desires-based system, and Event-based system, and add in a randomly generated system as well
+* Generated history should play a role in quest generation: obtain historical artifacts, uncover lost sites, and so on
+	These could be 'granted' through archaeologists, scholars, or reading history texts
+
+System-Generated Quests
+* Rather than generating quests through a "pick one in each column" random generation technique,
+	quests could be genereated as the direct result of in-game systems creating needs and notable events
+* So how would I do this?
+* A QuestRequest is generated when an NPC has a desire or need that they are unable to satisfy
+	Need some sort of behaviour-tree system to determine what type of quest is generate
+		What are all of the ways that the need can be resolved?
+			Do any of these methods align with/oppose the NPCs behaviour?
+
+Quests should be generated based on either A) Need or B) Desire
+* Each NPC/Group should be tracking both. Needs are simple, Desires are slightly more complicated. Possibly use Maslow's Hierarchy? Each day check
+	Physiological Needs
+	* Enough food?
+	* Enough water?
+	* Enough buildings for all occupants?
+	Safety Needs
+	* Are there bandits or monsters nearby or threatening self/settlement?
+	* Resource Safety Net - are production and stockpile levels at an adequate level? Need to be some % based on total population, extrapolated out
+	- Is the self/settlement health? Plague? Infection? Injury
+	- Is there an outstanding threat of harm - generated by the presence of monsters and bandits
+	- Is there a threat to property? Another settlement encroaching on territory
+	Love and Belonging
+	- Does the NPC have a partner?
+	- Does the NPC belong to a collective?
+	Esteem
+	- What does the NPC need to gain respect?
+	- What does the NPC need to gain status and recognition?
+	- What does the NPC need to gain strength?
+	- Does the NPC have freedom?
+
+The village elder or whatever title they hold should be the one managing Physiological and Safety Needs
+- Whether the village is in need of resources or requires an entity or group to be removed, negotiated with, etc.
+- Individual NPCs shouldn't have to worry about day-to-day needs like these unless a flag goes up that they're now starving
+
+Individual NPCs will manage their desires
+- Desire for a partner/children
+- Desire to be a part of a collective
+- Desire for respect, for status, for recognition
+- Desire for strength and freedom
+
+Alternatively, generate quests through events?
+- Monster/Bandit attacks/sightings on the road/nearby prompt a kill quest
+	- add in specifics whether just a sighting, if there have been casualties, where it was spotted
+- A settlement's resource stores drop below a certain percentage/Production Rate < Consumption Rate
+	- Prompts Negotiation Quest to trade with nearby settlement
+	- Prompts Kill quest to remove hostiles from a resource site previously ignored
+	- Prompts Negotiation Quest to request aid from larger, allied settlement
+- A plague or curse has descended upon a village, need magic/medicine
+	- Prompts Fetch Quest for medicine
+	- Prompts Escort Quest to bring in cleric/doctor
+	- Prompts Discovery Quest to uncover source of Plage/Curse 
+- (Need) A curse/possession has taken hold of an NPC, they must be excorcised. 
+
+	A village has a deficiency in food/water production - they generate a Fetch quest for said goods
+	A village has a deficiency in food/water production as the result of: A monster, a competing tribe, 	
+
+	A Fetch quest may be generated when an NPC comes into contact with a tome that mentions an artifact
+	A Delivery quest may be generated when an NPC refuses to travel to sell an item
+	A Delivery quest may be generated when an NPC needs to make an offering? 
+	An Escort quest may be generated when an NPC tries to travel somewhere but the Perceived Safety Rating of the route is too high
+	A Defend quest may be generated when a village learns of an incoming raid/attack
