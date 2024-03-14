@@ -52,3 +52,54 @@ Technically speaking, there is no such thing as a Runic Magic Caster, only a use
 
 At the basic level, a Runic “Caster” holds a plethora of Spell Tokens, Talismans, Stones, Totems, and Effigies which they dispense at will to cast spells
 
+# Metamagic
+Metamagic refers to the ability of a caster to modify the spell that they are casting to change its properties, such as level, damage, save, or other. 
+
+When a player selects a spell to cast, while they are selecting the target, several prompts will appear on the screen which will allow them to use Metamagic. 
+
+## Overcast
+Overcasting a spell means casting it at a higher Tier than its default. Theoretically, all spells should be able to function at Tier 1 and then are scaled up to their default based on the per-tier parameters they’re assigned. This includes a per-tier mana/piety cost. 
+Overcasting a spell increases its effectiveness and its cost. 
+The player can choose the tier at which to cast a spell by pressing the 1-0 keys, where a panel pops up at the bottom of the screen to show the current tier the spell is being cast at, tiers lower than its default are grayed out. 
+
+Pressing ‘M’ or clicking an on-screen button will unfold a menu that lists all of the other Metamagic available for the spell being cast. Any number of these can be applied to a single spell, so long as the player has enough mana to use them (those which are available but would increase the mana cost to an amount greater than what the player has become grayed out)
+
+
+### Splash
+Lays down a damage type-dependent area effect as an environmental hazard 
+
+### Elemental
+Same as transmuted but only Fire/frost/lightning
+
+### Transmuted
+Change the damage type of a spell
+
+### Subtle
+Removes the caster as the broadcasted source of the spell. 
+
+### Seeking
+Non-melee, Non-AoE spell gets bonus to hit
+
+### Quickened
+Half the casting time for a spell (AP cost)
+
+### Heightened 
+Increase the Save DC of a spell by 1
+
+### Extended
+Increase the duration of a spell by 2x
+
+### Distant
+Increases range of non-melee spell by 2x
+
+### Shaped
+AoE spells only. Effects ignore all creatures non-hostile to caster. 
+
+### Empowered
+Deal 1.5x damage
+
+### Maximize
+Damage-dealing spells only. Deals the maximum amount of damage possible for that spell. 
+
+
+
