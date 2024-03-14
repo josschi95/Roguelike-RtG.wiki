@@ -76,7 +76,7 @@ Need list of random events which can be generated and their Effects
 
 Historical Figure Types
 * Leader (of City/Town/Village/Hamlet)
-** Generated randomly for each Settlement. Successors become Historical Figures
+* Generated randomly for each Settlement. Successors become Historical Figures
 * Hero/Paragon/Champion (Can be evil or good)
 ** Generated randomly by chance from each Settlement
 * Legendary and Mythic Monsters
