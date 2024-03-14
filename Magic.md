@@ -57,7 +57,7 @@ Metamagic refers to the ability of a caster to modify the spell that they are ca
 
 When a player selects a spell to cast, while they are selecting the target, several prompts will appear on the screen which will allow them to use Metamagic. 
 
-## Overcast
+### Overcast
 Overcasting a spell means casting it at a higher Tier than its default. Theoretically, all spells should be able to function at Tier 1 and then are scaled up to their default based on the per-tier parameters they’re assigned. This includes a per-tier mana/piety cost. 
 Overcasting a spell increases its effectiveness and its cost. 
 The player can choose the tier at which to cast a spell by pressing the 1-0 keys, where a panel pops up at the bottom of the screen to show the current tier the spell is being cast at, tiers lower than its default are grayed out. 
