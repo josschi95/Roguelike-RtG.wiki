@@ -77,8 +77,10 @@ Need list of random events which can be generated and their Effects
 Historical Figure Types
 * Leader (of City/Town/Village/Hamlet)
 *        Generated randomly for each Settlement. Successors become Historical Figures
+
 * Hero/Paragon/Champion (Can be evil or good)
 *        Generated randomly by chance from each Settlement
+
 * Legendary and Mythic Monsters
 *        Generated randomly and placed in desired biomes. Claims territory like Settlements
 
@@ -188,6 +190,12 @@ For example, the Joker card can be dealt up or down, and accompanied by a Wand, 
 Procedural quests should be locked down as an implemented feature before procedural campaigns becomes a thing
 
 When a quest is generated, it is not “activated” until the player learns of it, whether through rumors or directly. In this way, timed quests aren’t discarded unnecessarily, but once the player learns of a quest, it has a timer that can run out and select an auto-resolution option. 
+
+Two Overarching Categories
+* Reactive: a quest generated as a result of another actor’s actions. (e.g. plague outbreak, goblin raid)
+* Active: a quest generated as a result of conditions being met for an actor (e.g. territory expansion)
+* In Maslow’s hierarchy, Reactive would fall under the bottom two categories (physiological needs, and safety) while Active would fall above that
+
 
 Notes on Quest Design
 * The biggest issue with procedural quests is they're implemented to be introduced and completed with no influence from or impact on the rest of the story or game. It doesn't matter how many twists there are (surprise location, bonus enemies, etc.), a quest to save a nameless NPC from a nameless villian in a nameless cave, and which results in all previous instances disappearing afterwards, is not engaging.
