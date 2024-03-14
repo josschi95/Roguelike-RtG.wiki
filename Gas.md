@@ -32,3 +32,15 @@
     * Flammable (no effect until lit)
     * Hot Ash (lowers visibility and burns)
     * Plague (disease)
+
+# Gas Simulation
+
+For gas simulation, I have two approaches that I can take. 
+* in the first approach (the simplest) I have a single grid which houses gas and each node holds a type and a density/volume. At the start of each round, each node averages itself with all surrounding neighbors. The major drawback of this approach is that there can only ever be a single type of gas in a node, so the presence of one gas blocks another. 
+* In the second approach each instance of a gas in a node is treated as its own entity, so a 5x5 cloud of gas would be 25 separate entities. In the same way, at the start of each round the gas averages it’s density/volume with all surrounding neighbors, spawning a new entity if a gas of that type is not present. This approach is more complicated but allows gasses to mix. 
+
+https://github.com/tmewett/BrogueCE/blob/f5869113c174c50ec5215d46598c72bcbb0a7234/src/brogue/Time.c#L1215
+
+Either approach would use a GasSystem to handle all dynamics, and all actions would be taken at the start of a round. 
+
+Some Gasses would also be flammable, igniting all flammable neighbors when a fire source is introduced. 
