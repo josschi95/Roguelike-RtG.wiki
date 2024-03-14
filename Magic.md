@@ -1,4 +1,7 @@
-Magic encompasses all mystical phenomena within the game world, with the exception of psionics should that be added. Magic is divided into 4(5) Disciplines which determine its rules and in-game presentation. 
+Magic encompasses all mystical phenomena within the game world, with the exception of psionics should that be added. 
+
+# Disciplines
+Magic is divided into 4(5) Disciplines which determine its rules and in-game presentation. 
 
 ## Arcane Discipline
 The Arcane Discipline approaches magic as a science to be studied, experimented with, and learned. Casting a spell through the Arcane Discipline is similar to a mathematician reciting a complex equation. Studious wizards are the prime example of practitioners of Arcane magic.
