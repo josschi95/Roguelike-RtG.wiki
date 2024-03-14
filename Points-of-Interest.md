@@ -1,6 +1,6 @@
 Points of Interest (POIs) are areas which hold a static structure or location which are generated during world creation. 
 
-Each World Map Tile (maybe with the exception of Aquatic Biomes) should have at least one POI to avoid the world feeling empty. 
+Each local map is quite large at 100x100 and the last thing I want is for the world to feel empty. Even with fast travel, every region map should have at least 5 of its local maps with either a POI or a random encounter 
 
 POIs are usually occupied by inhabitants, whether that be villagers at settlements, or monsters inhabiting an abandoned shack or mine. Empty POIs are used to spawn new groups of monsters and can become lairs.
 
