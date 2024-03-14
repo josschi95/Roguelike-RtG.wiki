@@ -291,3 +291,52 @@ Alternatively, generate quests through events?
 	A Delivery quest may be generated when an NPC needs to make an offering? 
 	An Escort quest may be generated when an NPC tries to travel somewhere but the Perceived Safety Rating of the route is too high
 	A Defend quest may be generated when a village learns of an incoming raid/attack
+
+# Procedural Magic System
+
+- Reference The Burning Wheel Magic Burner
+	Magic Systems - how it is cast
+- Biggest thing is that it has to fit into a tick/turn-based system
+	e.g. a spell that takes 5 ticks to cast is possible but also incredibly limited
+	at the same time, I also need to figure out how real-time tick-based combat will work
+		is it... an action of any type (move 1 square, attack, use item) is a turn? 
+			Severely limits movement and favors range
+				maybe that's a good thing for ranged combat?
+
+Braindump
+- Magic is divided into Sources and Schools
+- The Source is how the spell is created
+	expending energy (mana, Evocation?), a corporal offering (blood magic), devotion (divine, Invocation?), spirits (spirit(ual)), etc.
+- The Schools determine the broad category for spell effects
+	Conjuration, Necromancy, Elementalism, etc.
+- Theoretically, all sources can have all schools, but there should be limitiation (e.g. life deity doesn't like necromancy)
+- Pros and Cons of each Source?
+	Evocation - cost mana, mana potions, straightforward
+		Learn spells actively, possibly convert from other Sources
+	Invocation - "endless" casting, limited by devotion to that single deity, requires upkeep and evangelicization(?)
+		Learn new spells as devotion to deity increases
+		(Will also need to generate list of spells for each deity(Which will also be procedurally generated))
+			Deities can be Meta-Physical (created from nothing) or Ascendant (a mortal being who arose to godhood through action or collective worship)
+	Spirit - Requires communing with and offerings to the region's Primordial (Ancient Nature Spirit), otherwise same as Invocation minus casting time
+		
+	Shaman - All spells are instants, casting requires the use of Tokens/Effigies/Totems which are created through Rituals
+	Corporal - can use own or spilt blood to cast, using own blood costs HP
+
+Spell Casting
+- Spells can be cast in 3 forms (placeholder names)
+	Instant: immediately cast the spell
+	Bloom: Cast the spell over a sequence of turns, resulting in a more powerful effect
+		Increase in effect needs to outweigh just repeatedly casting the spell consecutive times
+	Ritual: Cast the spell over a long period of time, not viable in combat
+		May remove or modify the cost of the spell
+
+Source should affect the casting
+	e.g. Evocation Rituals don't cost Mana, Invocations cannot be Instant (literally praying), all Shaman spells are Instant, 
+
+Spell Properties
+- Effect (duh), magnitude, target, range, duration, cost
+
+The generation of magic could also be linked directly to the generated civilizations of the world,
+	so a world with no civilizations would have no magic
+	a civilization that worhsips deity A who has a domain of B would generate Divine spells of that comain
+
