@@ -1,9 +1,13 @@
 Major character limitations
-Creatures need the Magical Aptitude Trait to be able to take levels in Mage classes. All humanoid races have this Trait by default, maybe half of demihumans, and a select few of base monstrous races
+
+Creatures need the Magical Aptitude Trait to be able to take levels in Mage classes. 
+All humanoid races have this Trait by default, maybe half of demihumans, and a select few of base monstrous races
 Demihumans and monstrous races which do not have this trait likely have a subclass down the line which grants it. However, it may be specific to a single school of magic. 
+
 Magical Aptitude: all
 Arcane/Divine/Primal/Occult Aptitude
 specific to discipline
+
 Armor comes in sizes and form
 default is Medium Humanoid <Armor>
 Can have armor custom made for other sizes and forms, but is more expensive
