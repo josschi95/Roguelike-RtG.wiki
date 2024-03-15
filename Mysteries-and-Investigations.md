@@ -13,9 +13,15 @@ Ontogenetic: Generate a crime and then validate its existence
 
 I think I can (and should) have a mix of Teleological and Ontogenetic crimes
 * Some in-game events would trigger what I would consider more of an "investigation" 
-    * necromancer claiming lair => grave robbing => investigate 
+    * abandoned site is populated => necromancer is randomly selected => grave robbing => investigate 
     * honestly most monsters claiming a nearby lair will generate some event that leads to an investigation
     * I think this is a far superior method to "hey a necromancer showed up, go kill it"
+
+Each type of monster that can populate a 'lair' will have an effect on its surrounding area
+* necromancers lead to grave robbing
+* goblinoids lead to missing livestock
+* mananangaal leads to miscarriages
+* (lesser) vampires and werewolves lead to infected populations
 
 For the sake of Categorization, I can separate them into
 * Crime Investigations: pseudo-randomly generated thefts and murders
@@ -25,6 +31,8 @@ For the sake of Categorization, I can separate them into
 References:
 Shadow of Doubt - open world crime investigation game that uses procedural generation
 
+Take some inspiration from the Witcher 3 dragon quest. 
+* villagers see a flying beast eating sheep, they know nothing about wyverns so it must be a dragon
 
 Types of Crimes
 * Simple Crimes (covered in this passage)
