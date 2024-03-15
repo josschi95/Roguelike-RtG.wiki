@@ -48,29 +48,29 @@ Land Convoys are able to traverse most Terrestrial Terrains. These vehicles are 
 
 Land Vehicles include:
 * Carriages
-** 6 Medium creatures or 2 Large creatures
+    * 6 Medium creatures or 2 Large creatures
 * Carts
-** 2 Medium creatures or 1 Large creature
+    * 2 Medium creatures or 1 Large creature
 * Chariots
-** 2-6 Medium creatures or 1-2 Large creatures
+    * 2-6 Medium creatures or 1-2 Large creatures
 * Wagons
-** 4 medium creatures or 1 Large creature
+    * 4 medium creatures or 1 Large creature
 
 ### Naval Convoys
 Naval Convoys are able to traverse Aquatic Terrains such as Swamps, Rivers, Lakes, and Oceans. Not all Naval Vessels are able to traverse all of these Terrains, for instance, Galleys, Sailing Ships, and Warships cannot traverse Swamps, Lakes, or Rivers. The Speed of a Naval Vessel is determined by the body of water and the vehicle’s propulsion method. 
 
-* Naval Vessels include:
+Naval Vessels include:
 * Galley
-** 60 crew + 400 passengers
+    * 60 crew + 400 passengers
 * Longship
-** 40 + 150 passengers
+    * 40 + 150 passengers
 * Raft
-** 1-2 crew + 5 passengers
+    * 1-2 crew + 5 passengers
 * Rowboat
-** 1-2 crew + 3 passengers
+    * 1-2 crew + 3 passengers
 * Sailing Ship
-** 20 crew + 100 passengers
+    * 20 crew + 100 passengers
 * Skiff
-** 2-5 crew + 10 passengers
+    * 2-5 crew + 10 passengers
 * Warship
-** 50 crew + 200 passengers
+    * 50 crew + 200 passengers
