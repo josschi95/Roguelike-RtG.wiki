@@ -1,6 +1,28 @@
-Q) What is the purpose of including crime investigation in the game?
+The purpose of including mysteries and crime investigations in the game is to pull the focus away from combat, make the world feel more dynamic, add variety to quests
 
-A) To pull the focus away from combat, make the world feel more dynamic, add variety to quests
+# Mysteries
+Each needs to fall into a template which will determine how it is set up
+
+Theft of a valuable item
+* needs item of interest, could be anything with a standardized value of 100+
+* Needs owner of said item
+* Needs person who wants that item
+
+Murder mystery
+* needs murderer
+* Needs victim
+* Needs cause of death- tied to murderer
+* Needs reason- this could be tricky
+
+Monster Hunt
+* this is entirely dependent on the monster
+* Signs begin appearing around the settlement which are semi unique to each monster
+* Lair or regional effects: manifests in appearance or disappearance of items, villagers, monsters. Changes in the behavior of monsters or villagers 
+* Finding the lair is an easier step
+* Identifying the monster (and thus it’s strengths and weaknesses) should be the harder step
+
+Missing persons case
+* this could evolve into either a monster hunt or a murder mystery
 
 ## Methods of crime generation
 Teleological: Simulate the events which lead up to a crime
