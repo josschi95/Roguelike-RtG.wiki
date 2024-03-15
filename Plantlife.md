@@ -1,5 +1,8 @@
 Name, alchemical effects, preferred biome(s), and in-game sprites are randomly generated
 
+Procedural pixel sprite generation
+https://github.com/Shogan/PixelSpriteGenerator-Unity?tab=readme-ov-file
+
 So create a dictionary of effects with an int for uses left. Then just grab a random effect, decrease its count by 1, and then if zero, remove it from the dictionary.
 
 return dict.ElementAt(rand.Next(0, dict.Count)).Value;
