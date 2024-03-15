@@ -1,3 +1,31 @@
+Place Settlements
+Create a Leader
+Adapt to surroundings - travel, culture, religion, food, art
+Expand - production, trade, territory
+
+danger leads to militarization
+power-seeking leaders lead to militarization
+
+neighbors lead to trade
+diplomacy leads to trade
+
+empty land leads to exploration
+intrigue leads to exploration
+
+knowledge leads to research
+
+Leader Ideals
+* Power
+* Diplomacy
+* Knowledge
+* Art? Craftsmanship
+* Piety?
+
+I know that all of these things are interconnected, but I need a more straightforward cause and effect based system
+History generation should be long enough that there are ancient ruins to be discovered, else I could randomly place ancient civilizations with randomly generated knowledge, technology, history, and items
+- this makes for dungeons for the player, and archaeological sites for settlements to find, and add to their own knowledge base
+
+
 First generate surface sites using poisson disc sampling
 
 Continue this process with increasing radius for each negative z level. Maybe skip the first few levels to be occupied by dungeons with surface entrances?
