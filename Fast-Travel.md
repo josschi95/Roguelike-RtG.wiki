@@ -74,3 +74,37 @@ Naval Vessels include:
     * 2-5 crew + 10 passengers
 * Warship
     * 50 crew + 200 passengers
+
+
+## Travel Pace
+During Fast Travel, the player is able to switch between a [Fast], [Normal], and [Slow] Travel Pace. The player’s Travel Pace can be changed at any time during Fast Travel.
+ Traveling at a Fast pace halves Travel Time, gives a -5 Penalty to the player’s Survival/Perception roll when determining if they are ambushed, and increases the rate of Hunger/Dehydration (rate should be modified so that when the time difference is taken into account, it is still higher), and prevents passive HP/MP/SP regen. 
+
+### Fast Pace
+While traveling at a Fast Pace, the following effects are applied
+Travel Time is decreased by 25-50% (unsure yet)
+The player suffers a -5 penalty to Survival/Perception when rolling for Ambushes
+The player suffers a -5 penalty to Survival/Stealth when rolling for Hostile Awareness
+If on foot
+The player suffers an increased rate of Hunger and Dehydration (rate should be set so that it is still greater than normal when the time difference is accounted for)
+Prevents passive HP/MP/SP regen
+
+### Normal Pace
+While traveling at a Normal Pace, there are no additional bonuses or penalties
+
+### Slow Pace
+While traveling at a Slow Pace, the following effects are applied
+Travel Time is increased by 25-75%
+The player gains a +5 bonus to Survival/Perception when rolling for Ambushes
+The player gains a +5 bonus to Survival/Stealth when rolling for Hostile Awareness
+If on foot
+The player is able to passively forage for food and water, which automatically increases their satiation/hydration. Chance of finding food and water is dependent on Biome (no water in deserts/oceans, higher food scarcity in tundras, savannas, etc.)
+
+### Convoys
+For Land Convoys, the creatures pulling the vehicles suffer the effects listed under On Foot
+For Naval Convoys, if player propelled (rowboat, raft) same as On Foot, else cannot set Travel Pace 
+
+# Getting Lost
+While Fast Traveling, it is possible for the player to Get Lost. When this occurs, the player is forced to enter the Local Map and they cannot return to the World Map until they regain their bearings. You have a chance to regain your bearings each time that you enter a new zone. The chance of Getting Lost is dependent on your Survival Skill and the Terrain in which you are traveling. 
+
+It is also possible for the player to Get Lost by magical means, such as in an enchanted forest, or as the result of a creature’s Regional Effect. This cannot be avoided by non-magical means, such as the Wayfarer ability in the Ranger Class. 
